@@ -1,0 +1,97 @@
+{% load static %}
+
+<body>
+    <main>
+<!-- navbar start -->
+        <div class="header">
+            <div class="top-bar">
+                <nav class="top-nav-left">
+                    <ul class="nav_list">
+                        <li class="nav_item">
+                            <a href="" class="nav_link">About Us  <i class="fa-solid fa-address-card aboutusicon"></i></a>
+                        </li>
+                        <li class="nav_item">
+                            <a href="" class="nav_link">Contact Us  <i class="fa-solid fa-phone contactusicon"></i></a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="top-nav-right">
+                    <div class="top-nav-right-shopping">
+                        <nav>
+                            <ul class="nav_list">
+                                <li class="nav_item">
+                                    <a href="" class="nav_link">Wishlist <i class="fa-solid fa-heart wishlisticon"></i></a>
+                                </li>
+                                <li class="nav_item">
+                                    <a href="" class="nav_link">Cart <i class="fa-solid fa-cart-shopping carticon"></i></a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <nav>
+                        <ul class="nav_list">
+                            <li class="nav_item">
+                                <a href="" class="nav_link">Sign In  <i class="fa-solid fa-user signinicon"></i></a>
+                            </li>
+                            <li class="nav_item">
+                                <a href="{% url 'registerUser' %}" class="nav_link">Register  <i class="fa-solid fa-user-plus registericon"></i></a>
+                            </li>
+                            <li class="nav_item">
+                                <a href="" class="nav_link">Sell  <i class="fa-solid fa-sterling-sign sellicon"></i></a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>  
+            </div>
+            <div class="bottom-bar">
+                <div class="bottom-bar-left">
+                    <a href="{% url 'home' %}" class="logo">
+                        <img src="https://cdn.vectorstock.com/i/2000v/93/15/html5-css3-javascript-icon-set-vector-29309315.avif" alt="" class="logo__img">
+                    </a>
+                </div>
+                <div class="search-bar">
+                    <form class="search-bar-form">
+                        <div class="search-bar-field">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" class="search-bar-input" placeholder="Search..">
+                        </div>
+                        <button type="submit" class="search-button">Search</button> 
+                    </form>
+                </div>
+                <div class="nav-category">
+                   <li class="nav-dropdown"><a href="#">Categories <i class="fa-solid fa-bars categoriesicon"></i></a>
+                        <ul class="nav-menu">
+                            <li class="nav-drop1"><a href="#">Parts</a>
+                                 <ul class="nav-menu1">
+                                    <li class="nav-drop2"><a href="#">Accessories</a></li>
+                                    <li class="nav-drop2"><a href="#">Panels</a></li>
+                                    <li class="nav-drop2"><a href="#">Bumpers</a></li>
+                                    <li class="nav-drop2"><a href="#">Engines</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-drop1"><a href="#">Vehicles</a>
+                                 <ul class="nav-menu1">
+                                    <li class="nav-drop2"><a href="#">Cars</a></li>
+                                    <li class="nav-drop2"><a href="#">Vans</a></li>
+                                    <li class="nav-drop2"><a href="#">Bikes</a></li>
+                                    <li class="nav-drop2"><a href="#">7.5tonne+</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-drop1"><a href="#">Recovery</a>
+                                <ul class="nav-menu1">
+                                    <li class="nav-drop2"><a href="#">Recovery Services</a></li>
+                                    <li class="nav-drop2"><a href="#">Get Quote</a></li>
+                                    <li class="nav-drop2"><a href="#">Become a Partner</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </div>
+                <div class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </div>
+<!-- navbar end -->

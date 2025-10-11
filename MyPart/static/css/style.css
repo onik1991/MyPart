@@ -1524,3 +1524,105 @@ h1 {
    
  
 }
+/* footer end */
+
+
+
+/* register css start */
+
+/* register image background css */
+
+
+.register-image-container{
+    top: 16vh;
+    padding-left: 1vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    border-radius: 0.6vw;
+    width: 100vw;
+    height: 84vh;
+    display: flex;
+    position:relative;
+}
+
+.register-image{
+    object-fit: cover;
+    -webkit-mask-image: linear-gradient(to right, black, transparent 80%);
+    mask-image: linear-gradient(to right, black, transparent 80%);
+    border-radius: 0.6vw;
+    width: 100vw;
+    height: 80vh; 
+}
+
+.register-form-container {
+    background-color: #15ff00;
+    height: 70vh;
+    width: 40vw;
+    position:absolute;
+    top: 23vh;
+    border-radius: 0.6vw;
+    right: 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    transform: scale(1)
+}
+
+.register-form-container:hover{
+    transform: scale(105%)
+}
+
+.register-form-title{
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.register-form {
+    width: 30vw;
+    height: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.register-form-inline {
+    width: 50%;
+}
+
+.register-form-inline input {
+    width: 80%;
+    height: 4vh;
+    border-radius: 0.3vw;
+    border: none;
+
+}
+
+.register-form-width {
+    width: 100%;
+    align-self: center;
+}
+
+.register-form-width input {
+    width: 90%;
+    height: 4vh;
+    border-radius: 0.3vw;
+    border: none;
+}
+
+.register-form-button {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-form-button input{
+    width: 10vw;
+    height: 4vh;
+    border-radius: 0.3vw;
+    border: none; 
+}
+

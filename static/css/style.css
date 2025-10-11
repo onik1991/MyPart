@@ -1450,6 +1450,7 @@ h1 {
     padding-top: 5vh;
     padding-bottom: 15vh;
     background-color: rgb(78, 89, 100);
+    
 }
 
 /* .footer-section {
@@ -1521,6 +1522,5 @@ h1 {
 .footer-bottom {
     position: absolute;
     bottom: 2.5vh;
-   
- 
+
 }

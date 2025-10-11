@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+
+<div class="register-image-container">
+    <img src="https://images.netdirector.co.uk/gforces-auto/image/upload/w_440,h_293,q_auto,c_fill,f_auto,fl_lossy/auto-client/94d28595246ec8d25a67428f0a5f4e0b/johnsons_cupra_servicing_jump_bookaservice.jpg" 
+    class="register-image" alt="Register-image" />
+</div>
+<div class="register-form-container">
+    <form class="register-form" method="post" action="{% url 'registerUser' %}">
+        {% csrf_token %}
+        <div class="register-form-width">
+            <div class="register-form-title">Create an Account</div>
+        </div>
+        <div class="register-form-inline">
+            <!-- <input type="text" placeholder="First Name"> -->
+            <label>First Name</label>
+            {{form.first_name}}
+        </div>
+        <div class="register-form-inline">
+            <!-- <input type="text" placeholder="Last Name"> -->
+            <label>Last Name</label>
+            {{form.last_name}}
+        </div>
+        <div class="register-form-width">
+            <!-- <input type="text" placeholder="Username"> -->
+            <label>Username</label>
+            {{form.username}}
+        </div>
+        <div class="register-form-width">
+            <!-- <input type="text" placeholder="Email"> -->
+            <label>Email</label>
+            {{form.email}}
+        </div>
+        <div class="register-form-inline">
+            <!-- <input type="text" placeholder="Password"> -->
+            <label>Password</label>
+            {{form.password}}
+        </div> 
+        <div class="register-form-inline">
+            <!-- <input type="text" placeholder="Confirm Password"> -->
+            <label>Confirm Password</label>
+            {{form.confirm_password}} 
+        </div>
+        <ul class="errorlist">
+            {% for field in form %}
+                {% if field.errors %}
+                    {% for error in field.errors %}
+                        <li class="register-error">{{error}}</li>
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+
+            <li class="register-non-field-errors">{{form.non_field_errors}}</li>
+        </ul>
+        <div class="register-form-button">
+            <input type="submit" value="Register" class="register-form-button-input">
+        </div>
+        <div class="register-form-button">
+           {% include 'includes/alerts.html' %}
+        </div>
+        <div class="register-form-button"></div>
+             <div class="register-form-sign-in">
+                <span>Already Have an Account?</span>
+            </div>
+            <input type="submit" value="Sign In" class="register-form-button-input">
+        </div>
+    </form>
+</div>
+
+
+
+
+{% endblock %}
